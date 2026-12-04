@@ -1,3 +1,4 @@
-# Quant Edge
+# Quant Edge demo
 
-Static description page. No application code, no live data. Not financial advice.
+A clickable demo of a personal research app, running on made-up (synthetic) data. Nothing is saved or sent.
+Not financial advice.

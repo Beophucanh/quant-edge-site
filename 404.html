@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Quant Edge</title>
+    <link rel="icon" href="/quant-edge-site/favicon.svg" />
+    <script>
+      // Apply the saved appearance before first paint. Light is the primary appearance.
+      document.documentElement.dataset.theme = localStorage.getItem('qe.appearance') === '"dark"' ? 'dark' : 'light'
+      if (localStorage.getItem('qe.motion') === '"off"') document.documentElement.dataset.motion = 'off'
+    </script>
+    <script type="module" crossorigin src="/quant-edge-site/assets/index-B_n2mWMd.js"></script>
+    <link rel="stylesheet" crossorigin href="/quant-edge-site/assets/index-ilknuxaa.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
